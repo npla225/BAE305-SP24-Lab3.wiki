@@ -47,7 +47,8 @@ The goal of this lab was to introduce diodes and transistors into a circuit. We 
 ![IMG_8433](https://github.com/npla225/BAE305-SP24-Lab3/assets/156371043/73e9a485-0c0c-4d56-8847-8258504de169)
 
 **Part 2-Motor Driving Circuit**
-1.Begin with the circuit from Part 1-Step 3
+
+1. Begin with the circuit from Part 1-Step 3
 2. Remove the LED and replace it with a parallel loop in series that includes a diode and the electric motor
 3. Replace the preceding 270Ω resistor before the loop with a 2.2Ω resistor
 
